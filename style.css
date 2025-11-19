@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#app {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to right, #ae2735, #742e6a);
+}
+.left {
+  position: relative;
+  width: 20%;
+  height: 55%;
+  border-radius: 5px;
+  margin-left: 300px;
+  margin-top: 180px;
+  background-color: #d3a5b2;
+}
+.right {
+  position: relative;
+  width: 20%;
+  height: 55%;
+  border-radius: 5px;
+  margin-left: 1px;
+  margin-top: 180px;
+  background-color: #b06e89;
+}
+#Palyer1 {
+  text-align: center;
+  padding-top: 100px;
+  color: #fff;
+}
+#Player2 {
+  text-align: center;
+  padding-top: 100px;
+  color: #fff;
+}
+#scroe1 {
+  text-align: center;
+  color: #fff;
+  font-size: 40px;
+  margin-top: 20px;
+}
+#scroe2 {
+  text-align: center;
+  color: #fff;
+  font-size: 40px;
+  margin-top: 20px;
+}
+.active {
+  background-color: white;
+}
+#icon {
+  position: absolute;
+  margin-top: 200px;
+  margin-left: 520px;
+  justify-content: space-between;
+}
+img {
+  width: 100px;
+}
+
+#resent {
+  background-color: #f6f0f0;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 10px;
+}
+#play {
+  background-color: #f6f0f0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#break {
+  margin: 10px;
+  background-color: #f6f0f0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+#button {
+  align-items: center;
+  height: 30px;
+  width: 70px;
+  background-color: #bf2e57;
+  margin-left: 100px;
+}
+
+.active {
+  background-color: #ae2735;
+}
